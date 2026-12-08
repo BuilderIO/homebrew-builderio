@@ -3,8 +3,8 @@ require "language/node"
 class DevTools < Formula
   desc "Builder.io AI Powered Design to Code"
   homepage "https://www.builder.io/"
-  url "https://registry.npmjs.org/@builder.io/dev-tools/-/dev-tools-1.103.7.tgz"
-  sha256 "609d1f817f62837a9c77bd577a1aa481dd7d6b3f753d472aa28308ca3d8826fb"
+  url "https://registry.npmjs.org/@builder.io/dev-tools/-/dev-tools-1.103.8.tgz"
+  sha256 "5c3b192b8cef6154005231cd5df39b6330d5b73a254f8a839470102f065720cc"
 
   license "MIT"
 
